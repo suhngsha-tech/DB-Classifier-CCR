@@ -1,0 +1,730 @@
+{
+  "description": "120-pair four-tier psycholinguistic visual-similarity benchmark (30 pairs/tier)",
+  "references": [
+    "Yeh & Li (2002)",
+    "Liu et al. (2011)"
+  ],
+  "total_pairs": 120,
+  "pairs": [
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "晴",
+      "char_b": "睛"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "请",
+      "char_b": "清"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "清",
+      "char_b": "情"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "体",
+      "char_b": "休"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "椅",
+      "char_b": "倚"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "旱",
+      "char_b": "早"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "菜",
+      "char_b": "莱"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "问",
+      "char_b": "间"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "国",
+      "char_b": "团"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "住",
+      "char_b": "注"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "注",
+      "char_b": "柱"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "治",
+      "char_b": "冶"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "他",
+      "char_b": "她"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "作",
+      "char_b": "昨"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "识",
+      "char_b": "织"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "辨",
+      "char_b": "瓣"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "辨",
+      "char_b": "辫"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "折",
+      "char_b": "拆"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "拆",
+      "char_b": "诉"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "决",
+      "char_b": "诀"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "快",
+      "char_b": "块"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "倍",
+      "char_b": "培"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "培",
+      "char_b": "赔"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "材",
+      "char_b": "村"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "防",
+      "char_b": "访"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "访",
+      "char_b": "仿"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "妈",
+      "char_b": "吗"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "码",
+      "char_b": "蚂"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "园",
+      "char_b": "圆"
+    },
+    {
+      "tier": 3,
+      "tier_description": "Same structure + near-identical components (Level 1)",
+      "char_a": "远",
+      "char_b": "近"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "晴",
+      "char_b": "精"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "清",
+      "char_b": "湖"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "体",
+      "char_b": "做"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "椅",
+      "char_b": "机"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "菜",
+      "char_b": "花"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "问",
+      "char_b": "闹"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "国",
+      "char_b": "图"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "住",
+      "char_b": "仿"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "地",
+      "char_b": "块"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "妈",
+      "char_b": "好"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "访",
+      "char_b": "诉"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "病",
+      "char_b": "痛"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "架",
+      "char_b": "驾"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "思",
+      "char_b": "恩"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "江",
+      "char_b": "池"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "红",
+      "char_b": "织"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "树",
+      "char_b": "材"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "吹",
+      "char_b": "叹"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "饮",
+      "char_b": "饥"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "汉",
+      "char_b": "治"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "湖",
+      "char_b": "注"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "作",
+      "char_b": "倍"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "诈",
+      "char_b": "访"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "花",
+      "char_b": "草"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "字",
+      "char_b": "安"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "家",
+      "char_b": "定"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "闻",
+      "char_b": "闲"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "因",
+      "char_b": "固"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "进",
+      "char_b": "迎"
+    },
+    {
+      "tier": 2,
+      "tier_description": "Same structure + shared radical (Level 2)",
+      "char_a": "晶",
+      "char_b": "森"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "呆",
+      "char_b": "杏"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "古",
+      "char_b": "胡"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "早",
+      "char_b": "草"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "音",
+      "char_b": "明"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "间",
+      "char_b": "旱"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "因",
+      "char_b": "恩"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "加",
+      "char_b": "架"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "方",
+      "char_b": "房"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "亡",
+      "char_b": "忙"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "主",
+      "char_b": "注"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "木",
+      "char_b": "森"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "日",
+      "char_b": "晶"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "口",
+      "char_b": "品"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "口",
+      "char_b": "问"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "日",
+      "char_b": "间"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "心",
+      "char_b": "闷"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "玉",
+      "char_b": "国"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "木",
+      "char_b": "困"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "口",
+      "char_b": "回"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "古",
+      "char_b": "固"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "火",
+      "char_b": "炎"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "日",
+      "char_b": "昌"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "口",
+      "char_b": "吕"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "禾",
+      "char_b": "香"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "木",
+      "char_b": "李"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "女",
+      "char_b": "安"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "子",
+      "char_b": "字"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "大",
+      "char_b": "因"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "吉",
+      "char_b": "周"
+    },
+    {
+      "tier": 1,
+      "tier_description": "Different structure + shared sub-components (Level 3)",
+      "char_a": "矢",
+      "char_b": "医"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "日",
+      "char_b": "森"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "七",
+      "char_b": "国"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "体",
+      "char_b": "品"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "早",
+      "char_b": "问"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "江",
+      "char_b": "磊"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "火",
+      "char_b": "圆"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "女",
+      "char_b": "鑫"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "口",
+      "char_b": "懿"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "月",
+      "char_b": "病"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "山",
+      "char_b": "这"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "人",
+      "char_b": "图"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "心",
+      "char_b": "码"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "晴",
+      "char_b": "国"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "休",
+      "char_b": "旱"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "问",
+      "char_b": "菜"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "治",
+      "char_b": "晶"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "作",
+      "char_b": "品"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "妈",
+      "char_b": "团"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "访",
+      "char_b": "早"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "远",
+      "char_b": "林"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "识",
+      "char_b": "森"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "倍",
+      "char_b": "问"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "材",
+      "char_b": "病"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "思",
+      "char_b": "江"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "花",
+      "char_b": "机"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "湖",
+      "char_b": "安"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "树",
+      "char_b": "回"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "防",
+      "char_b": "炎"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "吹",
+      "char_b": "固"
+    },
+    {
+      "tier": 0,
+      "tier_description": "Unrelated control pairs",
+      "char_a": "红",
+      "char_b": "季"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "description": "24 deep Chinese character pairs (12 similar, 12 unrelated) spanning IDS depths 5-7",
+  "total_pairs": 24,
+  "pairs": [
+    {
+      "label": "similar",
+      "char_a": "瀛",
+      "char_b": "赢",
+      "depth_a": 6,
+      "depth_b": 4
+    },
+    {
+      "label": "similar",
+      "char_a": "灜",
+      "char_b": "瀛",
+      "depth_a": 7,
+      "depth_b": 6
+    },
+    {
+      "label": "similar",
+      "char_a": "镶",
+      "char_b": "攘",
+      "depth_a": 6,
+      "depth_b": 6
+    },
+    {
+      "label": "similar",
+      "char_a": "攘",
+      "char_b": "壤",
+      "depth_a": 6,
+      "depth_b": 6
+    },
+    {
+      "label": "similar",
+      "char_a": "疆",
+      "char_b": "僵",
+      "depth_a": 6,
+      "depth_b": 6
+    },
+    {
+      "label": "similar",
+      "char_a": "灌",
+      "char_b": "罐",
+      "depth_a": 5,
+      "depth_b": 5
+    },
+    {
+      "label": "similar",
+      "char_a": "藻",
+      "char_b": "澡",
+      "depth_a": 5,
+      "depth_b": 4
+    },
+    {
+      "label": "similar",
+      "char_a": "戆",
+      "char_b": "赣",
+      "depth_a": 5,
+      "depth_b": 4
+    },
+    {
+      "label": "similar",
+      "char_a": "攀",
+      "char_b": "樊",
+      "depth_a": 4,
+      "depth_b": 3
+    },
+    {
+      "label": "similar",
+      "char_a": "警",
+      "char_b": "敬",
+      "depth_a": 5,
+      "depth_b": 4
+    },
+    {
+      "label": "similar",
+      "char_a": "蘩",
+      "char_b": "繁",
+      "depth_a": 5,
+      "depth_b": 4
+    },
+    {
+      "label": "similar",
+      "char_a": "齉",
+      "char_b": "鼻",
+      "depth_a": 5,
+      "depth_b": 3
+    },
+    {
+      "label": "unrelated",
+      "char_a": "瀛",
+      "char_b": "爨",
+      "depth_a": 6,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "灜",
+      "char_b": "僵",
+      "depth_a": 7,
+      "depth_b": 6
+    },
+    {
+      "label": "unrelated",
+      "char_a": "镶",
+      "char_b": "灌",
+      "depth_a": 6,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "攘",
+      "char_b": "藻",
+      "depth_a": 6,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "疆",
+      "char_b": "鬱",
+      "depth_a": 6,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "罐",
+      "char_b": "戆",
+      "depth_a": 5,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "藻",
+      "char_b": "齉",
+      "depth_a": 5,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "戆",
+      "char_b": "藏",
+      "depth_a": 5,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "攀",
+      "char_b": "疆",
+      "depth_a": 4,
+      "depth_b": 6
+    },
+    {
+      "label": "unrelated",
+      "char_a": "警",
+      "char_b": "爨",
+      "depth_a": 5,
+      "depth_b": 5
+    },
+    {
+      "label": "unrelated",
+      "char_a": "蘩",
+      "char_b": "霸",
+      "depth_a": 5,
+      "depth_b": 3
+    },
+    {
+      "label": "unrelated",
+      "char_a": "齉",
+      "char_b": "露",
+      "depth_a": 5,
+      "depth_b": 4
+    }
+  ]
+}
