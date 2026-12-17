@@ -1,0 +1,23 @@
+{
+  "dataset": "gnt_demo",
+  "mode": "db_full",
+  "weighting": "exponential",
+  "optimizer": "adamw",
+  "epochs": 5,
+  "num_classes": 60,
+  "params_M": 27.033,
+  "val_best_top1_pct": 99.44,
+  "test_metrics": {
+    "samples": 360,
+    "top1_acc_pct": 98.06,
+    "top5_acc_pct": 100.0,
+    "similar_char_error_pct": 2.78,
+    "overall_sss": 0.9643,
+    "sss_by_level": {
+      "level_1": 0.9514,
+      "level_2": 0.9704,
+      "level_3": 0.9151
+    },
+    "ms_per_char": 1.1363
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "vram_gb": 16.0,
+    "pytorch": "2.2.2+cu118",
+    "cuda": "11.8",
+    "input_shape": "1x32x32",
+    "num_classes": 3755,
+    "warmup_iters": 40,
+    "timed_iters": 200
+  },
+  "parameters": {
+    "Only_ResNet50": {
+      "params_exact": 31193195,
+      "params_M": 31.19
+    },
+    "ResNet50_SE_MS": {
+      "params_exact": 27962731,
+      "params_M": 27.96
+    },
+    "DB_Classifier_SGB": {
+      "params_exact": 29168406,
+      "params_M": 29.17
+    }
+  },
+  "gpu_latency": {
+    "Only_ResNet50": {
+      "FP32": {
+        "1": {
+          "batch_size": 1,
+          "precision": "FP32",
+          "batch_mean_ms": 10.0986,
+          "batch_std_ms": 4.14,
+          "per_char_mean_ms": 10.0986,
+          "per_char_std_ms": 4.14,
+          "throughput_chars_per_sec": 99.0
+        },
+        "32": {
+          "batch_size": 32,
+          "precision": "FP32",
+          "batch_mean_ms": 28.2564,
+          "batch_std_ms": 5.0196,
+          "per_char_mean_ms": 0.883,
+          "per_char_std_ms": 0.1569,
+          "throughput_chars_per_sec": 1132.5
+        },
+        "64": {
+          "batch_size": 64,
+          "precision": "FP32",
+          "batch_mean_ms": 65.9341,
+          "batch_std_ms": 7.894,
+          "per_char_mean_ms": 1.0302,
+          "per_char_std_ms": 0.1233,
+          "throughput_chars_per_sec": 970.7
+        },
+        "256": {
+          "batch_size": 256,
+          "precision": "FP32",
+          "batch_mean_ms": 277.006,
+          "batch_std_ms": 29.6701,
+          "per_char_mean_ms": 1.0821,
+          "per_char_std_ms": 0.1159,
+          "throughput_chars_per_sec": 924.2
+        }
+      },
+      "FP16": {
+        "1": {
+          "batch_size": 1,
+          "precision": "FP16",
+          "batch_mean_ms": 15.0966,
+          "batch_std_ms": 2.8549,
+          "per_char_mean_ms": 15.0966,
+          "per_char_std_ms": 2.8549,
+          "throughput_chars_per_sec": 66.2
+        },
+        "256": {
+          "batch_size": 256,
+          "precision": "FP16",
+          "batch_mean_ms": 143.9325,
+          "batch_std_ms": 29.6168,
+          "per_char_mean_ms": 0.5622,
+          "per_char_std_ms": 0.1157,
+          "throughput_chars_per_sec": 1778.6
+        }
+      }
+    },
+    "ResNet50_SE_MS": {
+      "FP32": {
+        "1": {
+          "batch_size": 1,
+          "precision": "FP32",
+          "batch_mean_ms": 12.5217,
+          "batch_std_ms": 3.8757,
+          "per_char_mean_ms": 12.5217,
+          "per_char_std_ms": 3.8757,
+          "throughput_chars_per_sec": 79.9
+        },
+        "32": {
+          "batch_size": 32,
+          "precision": "FP32",
+          "batch_mean_ms": 31.964,
+          "batch_std_ms": 3.9945,
+          "per_char_mean_ms": 0.9989,
+          "per_char_std_ms": 0.1248,
+          "throughput_chars_per_sec": 1001.1
+        },
+        "64": {
+          "batch_size": 64,
+          "precision": "FP32",
+          "batch_mean_ms": 73.3901,
+          "batch_std_ms": 8.1214,
+          "per_char_mean_ms": 1.1467,
+          "per_char_std_ms": 0.1269,
+          "throughput_chars_per_sec": 872.1
+        },
+        "256": {
+          "batch_size": 256,
+          "precision": "FP32",
+          "batch_mean_ms": 292.9311,
+          "batch_std_ms": 60.6334,
+          "per_char_mean_ms": 1.1443,
+          "per_char_std_ms": 0.2368,
+          "throughput_chars_per_sec": 873.9
+        }
+      },
+      "FP16": {
+        "1": {
+          "batch_size": 1,
+          "precision": "FP16",
+          "batch_mean_ms": 14.6041,
+          "batch_std_ms": 3.4946,
+          "per_char_mean_ms": 14.6041,
+          "per_char_std_ms": 3.4946,
+          "throughput_chars_per_sec": 68.5
+        },
+        "256": {
+          "batch_size": 256,
+          "precision": "FP16",
+          "batch_mean_ms": 166.6865,
+          "batch_std_ms": 40.5192,
+          "per_char_mean_ms": 0.6511,
+          "per_char_std_ms": 0.1583,
+          "throughput_chars_per_sec": 1535.8
+        }
+      }
+    },
+    "DB_Classifier_SGB": {
+      "FP32": {
+        "1": {
+          "batch_size": 1,
+          "precision": "FP32",
+          "batch_mean_ms": 16.7655,
+          "batch_std_ms": 1.9005,
+          "per_char_mean_ms": 16.7655,
+          "per_char_std_ms": 1.9005,
+          "throughput_chars_per_sec": 59.6
+        },
+        "32": {
+          "batch_size": 32,
+          "precision": "FP32",
+          "batch_mean_ms": 38.0123,
+          "batch_std_ms": 10.6276,
+          "per_char_mean_ms": 1.1879,
+          "per_char_std_ms": 0.3321,
+          "throughput_chars_per_sec": 841.8
+        },
+        "64": {
+          "batch_size": 64,
+          "precision": "FP32",
+          "batch_mean_ms": 72.982,
+          "batch_std_ms": 10.1361,
+          "per_char_mean_ms": 1.1403,
+          "per_char_std_ms": 0.1584,
+          "throughput_chars_per_sec": 876.9
+        },
+        "256": {
+          "batch_size": 256,
+          "precision": "FP32",
+          "batch_mean_ms": 325.5113,
+          "batch_std_ms": 86.9529,
+          "per_char_mean_ms": 1.2715,
+          "per_char_std_ms": 0.3397,
+          "throughput_chars_per_sec": 786.5
+        }
+      },
+      "FP16": {
+        "1": {
+          "batch_size": 1,
+          "precision": "FP16",
+          "batch_mean_ms": 14.356,
+          "batch_std_ms": 2.5706,
+          "per_char_mean_ms": 14.356,
+          "per_char_std_ms": 2.5706,
+          "throughput_chars_per_sec": 69.7
+        },
+        "256": {
+          "batch_size": 256,
+          "precision": "FP16",
+          "batch_mean_ms": 173.341,
+          "batch_std_ms": 39.6327,
+          "per_char_mean_ms": 0.6771,
+          "per_char_std_ms": 0.1548,
+          "throughput_chars_per_sec": 1476.9
+        }
+      }
+    }
+  },
+  "sgb_gpu_lookup_overhead_fp32": {
+    "bs_1": {
+      "flb_per_char_ms": 12.5217,
+      "full_db_per_char_ms": 16.7655,
+      "sgb_gpu_delta_ms": 4.2438,
+      "sgb_gpu_delta_pct": 33.89
+    },
+    "bs_32": {
+      "flb_per_char_ms": 0.9989,
+      "full_db_per_char_ms": 1.1879,
+      "sgb_gpu_delta_ms": 0.189,
+      "sgb_gpu_delta_pct": 18.92
+    },
+    "bs_64": {
+      "flb_per_char_ms": 1.1467,
+      "full_db_per_char_ms": 1.1403,
+      "sgb_gpu_delta_ms": -0.0064,
+      "sgb_gpu_delta_pct": -0.56
+    },
+    "bs_256": {
+      "flb_per_char_ms": 1.1443,
+      "full_db_per_char_ms": 1.2715,
+      "sgb_gpu_delta_ms": 0.1272,
+      "sgb_gpu_delta_pct": 11.12
+    }
+  },
+  "sgb_cpu_onthefly_topk_overhead": {
+    "topk": 5,
+    "query_feature_extraction_ms": 31.351,
+    "query_feature_extraction_std_ms": 24.715,
+    "topk_cached_recursive_scoring_ms": 11.501,
+    "topk_cached_recursive_scoring_std_ms": 14.806,
+    "total_online_cpu_topk_ms": 42.852,
+    "mean_single_pair_ms": 2.2995,
+    "naive_all_3755_classes_extrapolated_ms": 8666.0
+  },
+  "dwa_inference_overhead_ms": 0.0,
+  "memory_mb": {
+    "bs_1_peak_mb": 645.1,
+    "bs_256_peak_mb": 1411.8,
+    "sim_matrix_3755x3755_fp32_mb": 53.79,
+    "sim_matrix_3755x3755_fp16_mb": 26.89
+  }
+}

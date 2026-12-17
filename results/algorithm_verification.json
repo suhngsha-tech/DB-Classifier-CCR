@@ -1,0 +1,476 @@
+{
+  "tests": {
+    "reflexivity": {
+      "passed": true,
+      "count": 16,
+      "max_error": 0.0
+    },
+    "symmetry_and_boundedness": {
+      "passed": true,
+      "pairs_checked": 15,
+      "max_abs_diff": 0.0
+    },
+    "termination": {
+      "passed": true,
+      "cases": [
+        {
+          "pair": "懿-懿",
+          "depths": [
+            4,
+            4
+          ],
+          "score": 1.0,
+          "leaf_root": false
+        },
+        {
+          "pair": "瀛-赢",
+          "depths": [
+            6,
+            4
+          ],
+          "score": 0.1213,
+          "leaf_root": false
+        },
+        {
+          "pair": "爨-鬱",
+          "depths": [
+            5,
+            5
+          ],
+          "score": 0.1372,
+          "leaf_root": false
+        },
+        {
+          "pair": "齉-鼻",
+          "depths": [
+            5,
+            3
+          ],
+          "score": 0.0214,
+          "leaf_root": false
+        },
+        {
+          "pair": "日-曰",
+          "depths": [
+            1,
+            1
+          ],
+          "score": 0.125,
+          "leaf_root": true
+        }
+      ]
+    },
+    "level_monotonicity": {
+      "passed": true,
+      "means": {
+        "Level_1": 0.4471,
+        "Level_2": 0.4396,
+        "Level_3": 0.1499,
+        "Unrelated": 0.084
+      }
+    }
+  },
+  "pair_scores": {
+    "Level_1_near_identical": {
+      "mean": 0.4471,
+      "std": 0.1104,
+      "min": 0.3036,
+      "max": 0.6278,
+      "samples": [
+        {
+          "pair": "晴-睛",
+          "S": 0.4455,
+          "S_stroke": 0.1556,
+          "S_struct": 0.6483,
+          "S_topo": 0.5908
+        },
+        {
+          "pair": "请-清",
+          "S": 0.4886,
+          "S_stroke": 0.1962,
+          "S_struct": 0.6981,
+          "S_topo": 0.6106
+        },
+        {
+          "pair": "体-休",
+          "S": 0.5548,
+          "S_stroke": 0.2629,
+          "S_struct": 0.7773,
+          "S_topo": 0.6103
+        },
+        {
+          "pair": "椅-倚",
+          "S": 0.3137,
+          "S_stroke": 0.064,
+          "S_struct": 0.4957,
+          "S_topo": 0.4025
+        },
+        {
+          "pair": "旱-早",
+          "S": 0.5931,
+          "S_stroke": 0.3776,
+          "S_struct": 0.7506,
+          "S_topo": 0.6675
+        },
+        {
+          "pair": "问-间",
+          "S": 0.6278,
+          "S_stroke": 0.393,
+          "S_struct": 0.8097,
+          "S_topo": 0.6581
+        },
+        {
+          "pair": "国-团",
+          "S": 0.5104,
+          "S_stroke": 0.1263,
+          "S_struct": 0.839,
+          "S_topo": 0.4039
+        },
+        {
+          "pair": "住-注",
+          "S": 0.4166,
+          "S_stroke": 0.3174,
+          "S_struct": 0.4627,
+          "S_topo": 0.5826
+        },
+        {
+          "pair": "治-冶",
+          "S": 0.4797,
+          "S_stroke": 0.3924,
+          "S_struct": 0.511,
+          "S_topo": 0.6721
+        },
+        {
+          "pair": "他-她",
+          "S": 0.3244,
+          "S_stroke": 0.1535,
+          "S_struct": 0.4192,
+          "S_topo": 0.5341
+        },
+        {
+          "pair": "作-昨",
+          "S": 0.3036,
+          "S_stroke": 0.1285,
+          "S_struct": 0.4106,
+          "S_topo": 0.4691
+        },
+        {
+          "pair": "识-织",
+          "S": 0.3071,
+          "S_stroke": 0.1419,
+          "S_struct": 0.4082,
+          "S_topo": 0.4622
+        }
+      ]
+    },
+    "Level_2_same_struct_shared_radical": {
+      "mean": 0.4396,
+      "std": 0.1274,
+      "min": 0.0946,
+      "max": 0.6319,
+      "samples": [
+        {
+          "pair": "晴-精",
+          "S": 0.4032,
+          "S_stroke": 0.3822,
+          "S_struct": 0.3701,
+          "S_topo": 0.6534
+        },
+        {
+          "pair": "清-湖",
+          "S": 0.4716,
+          "S_stroke": 0.148,
+          "S_struct": 0.7209,
+          "S_topo": 0.5197
+        },
+        {
+          "pair": "体-做",
+          "S": 0.4404,
+          "S_stroke": 0.0936,
+          "S_struct": 0.7093,
+          "S_topo": 0.4827
+        },
+        {
+          "pair": "椅-机",
+          "S": 0.4031,
+          "S_stroke": 0.0589,
+          "S_struct": 0.6922,
+          "S_topo": 0.3348
+        },
+        {
+          "pair": "菜-花",
+          "S": 0.4355,
+          "S_stroke": 0.0881,
+          "S_struct": 0.7065,
+          "S_topo": 0.4701
+        },
+        {
+          "pair": "问-闹",
+          "S": 0.4018,
+          "S_stroke": 0.092,
+          "S_struct": 0.6821,
+          "S_topo": 0.2388
+        },
+        {
+          "pair": "国-图",
+          "S": 0.4126,
+          "S_stroke": 0.0869,
+          "S_struct": 0.6939,
+          "S_topo": 0.3093
+        },
+        {
+          "pair": "晶-森",
+          "S": 0.0946,
+          "S_stroke": 0.0527,
+          "S_struct": 0.0888,
+          "S_topo": 0.2917
+        },
+        {
+          "pair": "住-仿",
+          "S": 0.5742,
+          "S_stroke": 0.2303,
+          "S_struct": 0.8514,
+          "S_topo": 0.5638
+        },
+        {
+          "pair": "地-块",
+          "S": 0.4455,
+          "S_stroke": 0.1169,
+          "S_struct": 0.7036,
+          "S_topo": 0.4699
+        },
+        {
+          "pair": "妈-好",
+          "S": 0.5606,
+          "S_stroke": 0.2786,
+          "S_struct": 0.7787,
+          "S_topo": 0.5978
+        },
+        {
+          "pair": "访-诉",
+          "S": 0.6319,
+          "S_stroke": 0.3471,
+          "S_struct": 0.8541,
+          "S_topo": 0.6603
+        }
+      ]
+    },
+    "Level_3_diff_struct_shared_part": {
+      "mean": 0.1499,
+      "std": 0.1069,
+      "min": 0.0475,
+      "max": 0.4753,
+      "samples": [
+        {
+          "pair": "呆-杏",
+          "S": 0.4753,
+          "S_stroke": 0.3036,
+          "S_struct": 0.6065,
+          "S_topo": 0.5063
+        },
+        {
+          "pair": "杏-休",
+          "S": 0.1807,
+          "S_stroke": 0.2014,
+          "S_struct": 0.1,
+          "S_topo": 0.5013
+        },
+        {
+          "pair": "古-胡",
+          "S": 0.0501,
+          "S_stroke": 0.08,
+          "S_struct": 0.0,
+          "S_topo": 0.1814
+        },
+        {
+          "pair": "早-草",
+          "S": 0.1666,
+          "S_stroke": 0.1172,
+          "S_struct": 0.154,
+          "S_topo": 0.427
+        },
+        {
+          "pair": "音-明",
+          "S": 0.1056,
+          "S_stroke": 0.0696,
+          "S_struct": 0.1,
+          "S_topo": 0.2773
+        },
+        {
+          "pair": "间-旱",
+          "S": 0.1055,
+          "S_stroke": 0.0734,
+          "S_struct": 0.1,
+          "S_topo": 0.261
+        },
+        {
+          "pair": "因-恩",
+          "S": 0.1615,
+          "S_stroke": 0.2589,
+          "S_struct": 0.0,
+          "S_topo": 0.5795
+        },
+        {
+          "pair": "加-架",
+          "S": 0.0475,
+          "S_stroke": 0.0506,
+          "S_struct": 0.0,
+          "S_topo": 0.2723
+        },
+        {
+          "pair": "方-房",
+          "S": 0.1555,
+          "S_stroke": 0.1051,
+          "S_struct": 0.1555,
+          "S_topo": 0.3572
+        },
+        {
+          "pair": "亡-忙",
+          "S": 0.1207,
+          "S_stroke": 0.1052,
+          "S_struct": 0.1207,
+          "S_topo": 0.1827
+        },
+        {
+          "pair": "主-注",
+          "S": 0.1461,
+          "S_stroke": 0.2243,
+          "S_struct": 0.0,
+          "S_topo": 0.5644
+        },
+        {
+          "pair": "木-森",
+          "S": 0.0831,
+          "S_stroke": 0.0425,
+          "S_struct": 0.0831,
+          "S_topo": 0.2458
+        }
+      ]
+    },
+    "Unrelated_pairs": {
+      "mean": 0.084,
+      "std": 0.0722,
+      "min": 0.0138,
+      "max": 0.2653,
+      "samples": [
+        {
+          "pair": "日-森",
+          "S": 0.0319,
+          "S_stroke": 0.0293,
+          "S_struct": 0.0319,
+          "S_topo": 0.0426
+        },
+        {
+          "pair": "七-国",
+          "S": 0.194,
+          "S_stroke": 0.1444,
+          "S_struct": 0.194,
+          "S_topo": 0.3926
+        },
+        {
+          "pair": "体-品",
+          "S": 0.0268,
+          "S_stroke": 0.0459,
+          "S_struct": 0.0,
+          "S_topo": 0.084
+        },
+        {
+          "pair": "早-问",
+          "S": 0.0453,
+          "S_stroke": 0.0637,
+          "S_struct": 0.0,
+          "S_topo": 0.1976
+        },
+        {
+          "pair": "江-磊",
+          "S": 0.0466,
+          "S_stroke": 0.048,
+          "S_struct": 0.0,
+          "S_topo": 0.2739
+        },
+        {
+          "pair": "火-圆",
+          "S": 0.2653,
+          "S_stroke": 0.2102,
+          "S_struct": 0.2653,
+          "S_topo": 0.4858
+        },
+        {
+          "pair": "女-鑫",
+          "S": 0.0393,
+          "S_stroke": 0.0139,
+          "S_struct": 0.0393,
+          "S_topo": 0.1407
+        },
+        {
+          "pair": "口-懿",
+          "S": 0.0138,
+          "S_stroke": 0.0108,
+          "S_struct": 0.0138,
+          "S_topo": 0.0255
+        },
+        {
+          "pair": "月-病",
+          "S": 0.0598,
+          "S_stroke": 0.0464,
+          "S_struct": 0.0598,
+          "S_topo": 0.1135
+        },
+        {
+          "pair": "山-这",
+          "S": 0.0758,
+          "S_stroke": 0.0498,
+          "S_struct": 0.0758,
+          "S_topo": 0.1797
+        },
+        {
+          "pair": "人-图",
+          "S": 0.0915,
+          "S_stroke": 0.0517,
+          "S_struct": 0.0915,
+          "S_topo": 0.2506
+        },
+        {
+          "pair": "心-码",
+          "S": 0.1176,
+          "S_stroke": 0.0694,
+          "S_struct": 0.1176,
+          "S_topo": 0.3105
+        }
+      ]
+    }
+  },
+  "bug_comparison": [
+    {
+      "pair": "晴-睛",
+      "type": "Highly similar",
+      "ssim": 0.8854,
+      "raw_dtw_dist": 10.8901,
+      "norm_dtw_dist": 0.6406,
+      "s_dtw_exp": 0.527,
+      "old_buggy_S_stroke": 0.7774,
+      "corrected_S_stroke": 0.1556
+    },
+    {
+      "pair": "体-休",
+      "type": "Highly similar",
+      "ssim": 0.9083,
+      "raw_dtw_dist": 9.4408,
+      "norm_dtw_dist": 0.6743,
+      "s_dtw_exp": 0.5095,
+      "old_buggy_S_stroke": 1.156,
+      "corrected_S_stroke": 0.2629
+    },
+    {
+      "pair": "日-森",
+      "type": "Dissimilar",
+      "ssim": 0.6398,
+      "raw_dtw_dist": 20.3636,
+      "norm_dtw_dist": 1.0182,
+      "s_dtw_exp": 0.3613,
+      "old_buggy_S_stroke": 0.3451,
+      "corrected_S_stroke": 0.0293
+    }
+  ],
+  "elapsed_sec": 5.291
+}

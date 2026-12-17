@@ -1,0 +1,429 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "epochs": 18,
+  "num_classes": 60,
+  "train_samples": 2400,
+  "test_samples_per_seed": 1800,
+  "models_5seed_summary": {
+    "Only_ResNet50": {
+      "top1": {
+        "mean": 48.6,
+        "std": 3.2197,
+        "ci95_low": 44.6022,
+        "ci95_high": 52.5978,
+        "ci95_half": 3.9978,
+        "per_seed": [
+          45.7222,
+          45.2222,
+          53.0556,
+          49.1111,
+          49.8889
+        ]
+      },
+      "top5": {
+        "mean": 64.2222,
+        "std": 3.9179,
+        "ci95_low": 59.3574,
+        "ci95_high": 69.087,
+        "ci95_half": 4.8648,
+        "per_seed": [
+          60.7222,
+          61.7778,
+          70.7778,
+          64.0,
+          63.8333
+        ]
+      },
+      "macro_f1": {
+        "mean": 51.5435,
+        "std": 1.9371,
+        "ci95_low": 49.1382,
+        "ci95_high": 53.9488,
+        "ci95_half": 2.4053,
+        "per_seed": [
+          50.328,
+          49.656,
+          54.6041,
+          51.0161,
+          52.1131
+        ]
+      },
+      "pair_err": {
+        "mean": 51.5833,
+        "std": 2.7408,
+        "ci95_low": 48.1802,
+        "ci95_high": 54.9865,
+        "ci95_half": 3.4032,
+        "per_seed": [
+          54.9306,
+          53.4028,
+          47.9167,
+          51.5278,
+          50.1389
+        ]
+      },
+      "sss": {
+        "mean": 0.4033,
+        "std": 0.0192,
+        "ci95_low": 0.3795,
+        "ci95_high": 0.4271,
+        "ci95_half": 0.0238,
+        "per_seed": [
+          0.3991,
+          0.3743,
+          0.4263,
+          0.412,
+          0.405
+        ]
+      }
+    },
+    "FLB_ResNet50_SE": {
+      "top1": {
+        "mean": 62.3444,
+        "std": 1.7264,
+        "ci95_low": 60.2008,
+        "ci95_high": 64.4881,
+        "ci95_half": 2.1436,
+        "per_seed": [
+          59.6667,
+          62.6111,
+          62.1667,
+          64.4444,
+          62.8333
+        ]
+      },
+      "top5": {
+        "mean": 79.0667,
+        "std": 2.019,
+        "ci95_low": 76.5598,
+        "ci95_high": 81.5735,
+        "ci95_half": 2.5069,
+        "per_seed": [
+          77.0,
+          81.3889,
+          76.9444,
+          80.4444,
+          79.5556
+        ]
+      },
+      "macro_f1": {
+        "mean": 63.818,
+        "std": 1.2847,
+        "ci95_low": 62.2227,
+        "ci95_high": 65.4132,
+        "ci95_half": 1.5952,
+        "per_seed": [
+          61.982,
+          64.1602,
+          63.3445,
+          65.4927,
+          64.1104
+        ]
+      },
+      "pair_err": {
+        "mean": 39.75,
+        "std": 1.1883,
+        "ci95_low": 38.2745,
+        "ci95_high": 41.2255,
+        "ci95_half": 1.4755,
+        "per_seed": [
+          41.6667,
+          38.5417,
+          39.5139,
+          39.0972,
+          39.9306
+        ]
+      },
+      "sss": {
+        "mean": 0.4846,
+        "std": 0.0105,
+        "ci95_low": 0.4716,
+        "ci95_high": 0.4976,
+        "ci95_half": 0.013,
+        "per_seed": [
+          0.4731,
+          0.4833,
+          0.4813,
+          0.5017,
+          0.4836
+        ]
+      }
+    },
+    "DB_Classifier": {
+      "top1": {
+        "mean": 64.6444,
+        "std": 1.8748,
+        "ci95_low": 62.3166,
+        "ci95_high": 66.9723,
+        "ci95_half": 2.3279,
+        "per_seed": [
+          63.7222,
+          65.7778,
+          63.2778,
+          67.3889,
+          63.0556
+        ]
+      },
+      "top5": {
+        "mean": 81.9556,
+        "std": 1.1583,
+        "ci95_low": 80.5173,
+        "ci95_high": 83.3938,
+        "ci95_half": 1.4382,
+        "per_seed": [
+          81.7778,
+          83.6111,
+          80.7222,
+          81.1111,
+          82.5556
+        ]
+      },
+      "macro_f1": {
+        "mean": 65.8071,
+        "std": 1.7508,
+        "ci95_low": 63.6332,
+        "ci95_high": 67.9811,
+        "ci95_half": 2.174,
+        "per_seed": [
+          64.5989,
+          66.9809,
+          64.2303,
+          68.2921,
+          64.9335
+        ]
+      },
+      "pair_err": {
+        "mean": 37.4861,
+        "std": 1.5066,
+        "ci95_low": 35.6154,
+        "ci95_high": 39.3569,
+        "ci95_half": 1.8707,
+        "per_seed": [
+          38.3333,
+          35.625,
+          38.4028,
+          36.1111,
+          38.9583
+        ]
+      },
+      "sss": {
+        "mean": 0.4967,
+        "std": 0.0127,
+        "ci95_low": 0.4809,
+        "ci95_high": 0.5125,
+        "ci95_half": 0.0158,
+        "per_seed": [
+          0.4852,
+          0.5118,
+          0.4819,
+          0.5011,
+          0.5035
+        ]
+      }
+    }
+  },
+  "paired_tests": {
+    "DB_vs_ResNet50": {
+      "top1": {
+        "mean_diff": 16.0444,
+        "std_diff": 4.2232,
+        "t_stat": 8.4951,
+        "p_value_ttest": 0.001053,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 3.799
+      },
+      "top5": {
+        "mean_diff": 17.7333,
+        "std_diff": 4.7402,
+        "t_stat": 8.3652,
+        "p_value_ttest": 0.001117,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 3.741
+      },
+      "macro_f1": {
+        "mean_diff": 14.2637,
+        "std_diff": 3.2417,
+        "t_stat": 9.8389,
+        "p_value_ttest": 0.0005985,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 4.4
+      },
+      "pair_err": {
+        "mean_diff": -14.0972,
+        "std_diff": 3.5725,
+        "t_stat": -8.8236,
+        "p_value_ttest": 0.0009105,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": -3.946
+      },
+      "sss": {
+        "mean_diff": 0.0934,
+        "std_diff": 0.0295,
+        "t_stat": 7.0794,
+        "p_value_ttest": 0.002101,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 3.166
+      }
+    },
+    "DB_vs_FLB_SE": {
+      "top1": {
+        "mean_diff": 2.3,
+        "std_diff": 1.5795,
+        "t_stat": 3.2561,
+        "p_value_ttest": 0.0312,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 1.456
+      },
+      "top5": {
+        "mean_diff": 2.8889,
+        "std_diff": 1.5615,
+        "t_stat": 4.1369,
+        "p_value_ttest": 0.01441,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 1.85
+      },
+      "macro_f1": {
+        "mean_diff": 1.9892,
+        "std_diff": 1.0391,
+        "t_stat": 4.2806,
+        "p_value_ttest": 0.01284,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 1.914
+      },
+      "pair_err": {
+        "mean_diff": -2.2639,
+        "std_diff": 1.1279,
+        "t_stat": -4.4881,
+        "p_value_ttest": 0.01092,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": -2.007
+      },
+      "sss": {
+        "mean_diff": 0.0121,
+        "std_diff": 0.0125,
+        "t_stat": 2.1646,
+        "p_value_ttest": 0.09639,
+        "p_value_wilcoxon": 0.1875,
+        "cohen_dz": 0.968
+      }
+    },
+    "FLB_SE_vs_ResNet50": {
+      "top1": {
+        "mean_diff": 13.7444,
+        "std_diff": 3.0804,
+        "t_stat": 9.9773,
+        "p_value_ttest": 0.000567,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 4.462
+      },
+      "top5": {
+        "mean_diff": 14.8444,
+        "std_diff": 5.0845,
+        "t_stat": 6.5283,
+        "p_value_ttest": 0.002844,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 2.92
+      },
+      "macro_f1": {
+        "mean_diff": 12.2745,
+        "std_diff": 2.386,
+        "t_stat": 11.5031,
+        "p_value_ttest": 0.0003261,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 5.144
+      },
+      "pair_err": {
+        "mean_diff": -11.8333,
+        "std_diff": 2.5485,
+        "t_stat": -10.3825,
+        "p_value_ttest": 0.0004859,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": -4.643
+      },
+      "sss": {
+        "mean_diff": 0.0813,
+        "std_diff": 0.02,
+        "t_stat": 9.096,
+        "p_value_ttest": 0.0008101,
+        "p_value_wilcoxon": 0.0625,
+        "cohen_dz": 4.068
+      }
+    }
+  },
+  "mcnemar_tests": {
+    "pooled_9000_DB_vs_ResNet50": {
+      "a_right_b_wrong": 1676,
+      "a_wrong_b_right": 232,
+      "discordant_total": 1908,
+      "chi2_cc": 1091.325,
+      "p_value_chi2": 2.537e-239,
+      "p_value_exact": 1.299e-269
+    },
+    "pooled_9000_DB_vs_FLB_SE": {
+      "a_right_b_wrong": 572,
+      "a_wrong_b_right": 365,
+      "discordant_total": 937,
+      "chi2_cc": 45.289,
+      "p_value_chi2": 1.7e-11,
+      "p_value_exact": 1.412e-11
+    },
+    "seed11_1800_DB_vs_ResNet50": {
+      "a_right_b_wrong": 347,
+      "a_wrong_b_right": 23,
+      "discordant_total": 370,
+      "chi2_cc": 281.97,
+      "p_value_chi2": 2.794e-63,
+      "p_value_exact": 2.007e-75
+    },
+    "seed11_1800_DB_vs_FLB_SE": {
+      "a_right_b_wrong": 133,
+      "a_wrong_b_right": 60,
+      "discordant_total": 193,
+      "chi2_cc": 26.86,
+      "p_value_chi2": 2.187e-07,
+      "p_value_exact": 1.574e-07
+    }
+  },
+  "wilson_ci95_hwdb11_n223991": {
+    "ResNet50": {
+      "acc_pct": 94.2,
+      "ci95": [
+        94.102,
+        94.296
+      ],
+      "half_width": 0.097
+    },
+    "HOG+SVM": {
+      "acc_pct": 85.7,
+      "ci95": [
+        85.554,
+        85.844
+      ],
+      "half_width": 0.145
+    },
+    "Siamese": {
+      "acc_pct": 92.5,
+      "ci95": [
+        92.39,
+        92.608
+      ],
+      "half_width": 0.109
+    },
+    "DB-Classifier": {
+      "acc_pct": 98.1,
+      "ci95": [
+        98.043,
+        98.156
+      ],
+      "half_width": 0.057
+    }
+  },
+  "elapsed_sec": 676.94
+}

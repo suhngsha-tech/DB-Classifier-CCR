@@ -1,0 +1,418 @@
+{
+  "depth_gt5_evaluation": {
+    "total_deep_pairs": 24,
+    "pairs_with_depth_gt_5": 11,
+    "max_tree_depth_in_set": 7,
+    "decay_schedule": [
+      {
+        "depth": 1,
+        "omega_d": 1.0,
+        "beta_d": 0.5,
+        "below_theta_01": false
+      },
+      {
+        "depth": 2,
+        "omega_d": 0.6,
+        "beta_d": 0.3,
+        "below_theta_01": false
+      },
+      {
+        "depth": 3,
+        "omega_d": 0.36,
+        "beta_d": 0.18,
+        "below_theta_01": false
+      },
+      {
+        "depth": 4,
+        "omega_d": 0.216,
+        "beta_d": 0.108,
+        "below_theta_01": false
+      },
+      {
+        "depth": 5,
+        "omega_d": 0.1296,
+        "beta_d": 0.0648,
+        "below_theta_01": false
+      },
+      {
+        "depth": 6,
+        "omega_d": 0.0778,
+        "beta_d": 0.0389,
+        "below_theta_01": true
+      },
+      {
+        "depth": 7,
+        "omega_d": 0.0467,
+        "beta_d": 0.0233,
+        "below_theta_01": true
+      }
+    ],
+    "depth_sweep": [
+      {
+        "config": "d_max=2 (unguarded)",
+        "d_max": 2,
+        "omega_min": 0.0,
+        "roc_auc": 0.7292,
+        "similar_mean": 0.2847,
+        "unrelated_mean": 0.118,
+        "mae_vs_d7_all": 0.003354,
+        "max_err_vs_d7_all": 0.024899,
+        "max_err_vs_d7_gt5": 0.011252,
+        "mean_ms_per_pair": 4.418
+      },
+      {
+        "config": "d_max=3 (unguarded)",
+        "d_max": 3,
+        "omega_min": 0.0,
+        "roc_auc": 0.7222,
+        "similar_mean": 0.2804,
+        "unrelated_mean": 0.1189,
+        "mae_vs_d7_all": 4.1e-05,
+        "max_err_vs_d7_all": 0.000995,
+        "max_err_vs_d7_gt5": 0.000995,
+        "mean_ms_per_pair": 4.766
+      },
+      {
+        "config": "d_max=4 (unguarded)",
+        "d_max": 4,
+        "omega_min": 0.0,
+        "roc_auc": 0.7222,
+        "similar_mean": 0.2804,
+        "unrelated_mean": 0.1188,
+        "mae_vs_d7_all": 0.0,
+        "max_err_vs_d7_all": 0.0,
+        "max_err_vs_d7_gt5": 0.0,
+        "mean_ms_per_pair": 4.857
+      },
+      {
+        "config": "d_max=5 (default, omega_min=0.1)",
+        "d_max": 5,
+        "omega_min": 0.1,
+        "roc_auc": 0.7222,
+        "similar_mean": 0.2804,
+        "unrelated_mean": 0.1188,
+        "mae_vs_d7_all": 0.0,
+        "max_err_vs_d7_all": 0.0,
+        "max_err_vs_d7_gt5": 0.0,
+        "mean_ms_per_pair": 5.511
+      },
+      {
+        "config": "d_max=5 (unguarded)",
+        "d_max": 5,
+        "omega_min": 0.0,
+        "roc_auc": 0.7222,
+        "similar_mean": 0.2804,
+        "unrelated_mean": 0.1188,
+        "mae_vs_d7_all": 0.0,
+        "max_err_vs_d7_all": 0.0,
+        "max_err_vs_d7_gt5": 0.0,
+        "mean_ms_per_pair": 5.443
+      },
+      {
+        "config": "d_max=6 (unguarded)",
+        "d_max": 6,
+        "omega_min": 0.0,
+        "roc_auc": 0.7222,
+        "similar_mean": 0.2804,
+        "unrelated_mean": 0.1188,
+        "mae_vs_d7_all": 0.0,
+        "max_err_vs_d7_all": 0.0,
+        "max_err_vs_d7_gt5": 0.0,
+        "mean_ms_per_pair": 5.328
+      },
+      {
+        "config": "d_max=7 (full depth)",
+        "d_max": 7,
+        "omega_min": 0.0,
+        "roc_auc": 0.7222,
+        "similar_mean": 0.2804,
+        "unrelated_mean": 0.1188,
+        "mae_vs_d7_all": 0.0,
+        "max_err_vs_d7_all": 0.0,
+        "max_err_vs_d7_gt5": 0.0,
+        "mean_ms_per_pair": 5.159
+      }
+    ],
+    "pair_depths": [
+      {
+        "pair": "瀛-赢",
+        "similar": true,
+        "depth_a": 6,
+        "depth_b": 4,
+        "max_depth": 6
+      },
+      {
+        "pair": "灜-瀛",
+        "similar": true,
+        "depth_a": 7,
+        "depth_b": 6,
+        "max_depth": 7
+      },
+      {
+        "pair": "镶-攘",
+        "similar": true,
+        "depth_a": 6,
+        "depth_b": 6,
+        "max_depth": 6
+      },
+      {
+        "pair": "攘-壤",
+        "similar": true,
+        "depth_a": 6,
+        "depth_b": 6,
+        "max_depth": 6
+      },
+      {
+        "pair": "疆-僵",
+        "similar": true,
+        "depth_a": 6,
+        "depth_b": 6,
+        "max_depth": 6
+      },
+      {
+        "pair": "灌-罐",
+        "similar": true,
+        "depth_a": 5,
+        "depth_b": 5,
+        "max_depth": 5
+      },
+      {
+        "pair": "藻-澡",
+        "similar": true,
+        "depth_a": 5,
+        "depth_b": 4,
+        "max_depth": 5
+      },
+      {
+        "pair": "戆-赣",
+        "similar": true,
+        "depth_a": 5,
+        "depth_b": 4,
+        "max_depth": 5
+      },
+      {
+        "pair": "攀-樊",
+        "similar": true,
+        "depth_a": 4,
+        "depth_b": 3,
+        "max_depth": 4
+      },
+      {
+        "pair": "警-敬",
+        "similar": true,
+        "depth_a": 5,
+        "depth_b": 4,
+        "max_depth": 5
+      },
+      {
+        "pair": "蘩-繁",
+        "similar": true,
+        "depth_a": 5,
+        "depth_b": 4,
+        "max_depth": 5
+      },
+      {
+        "pair": "齉-鼻",
+        "similar": true,
+        "depth_a": 5,
+        "depth_b": 3,
+        "max_depth": 5
+      },
+      {
+        "pair": "瀛-爨",
+        "similar": false,
+        "depth_a": 6,
+        "depth_b": 5,
+        "max_depth": 6
+      },
+      {
+        "pair": "灜-僵",
+        "similar": false,
+        "depth_a": 7,
+        "depth_b": 6,
+        "max_depth": 7
+      },
+      {
+        "pair": "镶-灌",
+        "similar": false,
+        "depth_a": 6,
+        "depth_b": 5,
+        "max_depth": 6
+      },
+      {
+        "pair": "攘-藻",
+        "similar": false,
+        "depth_a": 6,
+        "depth_b": 5,
+        "max_depth": 6
+      },
+      {
+        "pair": "疆-鬱",
+        "similar": false,
+        "depth_a": 6,
+        "depth_b": 5,
+        "max_depth": 6
+      },
+      {
+        "pair": "罐-戆",
+        "similar": false,
+        "depth_a": 5,
+        "depth_b": 5,
+        "max_depth": 5
+      },
+      {
+        "pair": "藻-齉",
+        "similar": false,
+        "depth_a": 5,
+        "depth_b": 5,
+        "max_depth": 5
+      },
+      {
+        "pair": "戆-藏",
+        "similar": false,
+        "depth_a": 5,
+        "depth_b": 5,
+        "max_depth": 5
+      },
+      {
+        "pair": "攀-疆",
+        "similar": false,
+        "depth_a": 4,
+        "depth_b": 6,
+        "max_depth": 6
+      },
+      {
+        "pair": "警-爨",
+        "similar": false,
+        "depth_a": 5,
+        "depth_b": 5,
+        "max_depth": 5
+      },
+      {
+        "pair": "蘩-霸",
+        "similar": false,
+        "depth_a": 5,
+        "depth_b": 3,
+        "max_depth": 5
+      },
+      {
+        "pair": "齉-露",
+        "similar": false,
+        "depth_a": 5,
+        "depth_b": 4,
+        "max_depth": 5
+      }
+    ]
+  },
+  "writing_style_robustness": {
+    "device": "NVIDIA GeForce RTX 4060 Ti",
+    "num_confusable_classes": 60,
+    "train_samples": 2880,
+    "epochs": 22,
+    "models": {
+      "Only_ResNet50": {
+        "train_seconds": 107.08,
+        "domains": {
+          "Printed_Standard": {
+            "top1_acc": 95.56,
+            "macro_f1": 95.5,
+            "num_samples": 720
+          },
+          "Regular_Script": {
+            "top1_acc": 100.0,
+            "macro_f1": 100.0,
+            "num_samples": 600
+          },
+          "Clerical_Unseen": {
+            "top1_acc": 24.83,
+            "macro_f1": 19.01,
+            "num_samples": 600
+          },
+          "SemiCursive_Unseen": {
+            "top1_acc": 18.5,
+            "macro_f1": 13.61,
+            "num_samples": 600
+          },
+          "CursiveLike_Unseen": {
+            "top1_acc": 19.17,
+            "macro_f1": 15.89,
+            "num_samples": 600
+          },
+          "Deformed_Handwriting": {
+            "top1_acc": 53.67,
+            "macro_f1": 57.26,
+            "num_samples": 600
+          }
+        }
+      },
+      "DB_Classifier": {
+        "train_seconds": 264.01,
+        "domains": {
+          "Printed_Standard": {
+            "top1_acc": 97.5,
+            "macro_f1": 97.45,
+            "num_samples": 720
+          },
+          "Regular_Script": {
+            "top1_acc": 100.0,
+            "macro_f1": 100.0,
+            "num_samples": 600
+          },
+          "Clerical_Unseen": {
+            "top1_acc": 39.17,
+            "macro_f1": 31.71,
+            "num_samples": 600
+          },
+          "SemiCursive_Unseen": {
+            "top1_acc": 39.67,
+            "macro_f1": 31.12,
+            "num_samples": 600
+          },
+          "CursiveLike_Unseen": {
+            "top1_acc": 49.17,
+            "macro_f1": 42.45,
+            "num_samples": 600
+          },
+          "Deformed_Handwriting": {
+            "top1_acc": 66.83,
+            "macro_f1": 68.79,
+            "num_samples": 600
+          }
+        }
+      }
+    },
+    "alg1_cross_style_template_stability": {
+      "Printed_Songti": {
+        "same_char_mean_sim": 0.6752,
+        "confusable_pair_mean_sim": 0.5501,
+        "separation_margin": 0.1251
+      },
+      "Printed_Heiti": {
+        "same_char_mean_sim": 0.6658,
+        "confusable_pair_mean_sim": 0.4917,
+        "separation_margin": 0.1741
+      },
+      "Clerical_Lishu": {
+        "same_char_mean_sim": 0.6599,
+        "confusable_pair_mean_sim": 0.6013,
+        "separation_margin": 0.0585
+      },
+      "SemiCursive_Xingkai": {
+        "same_char_mean_sim": 0.6071,
+        "confusable_pair_mean_sim": 0.4735,
+        "separation_margin": 0.1336
+      },
+      "CursiveLike_ShuTi": {
+        "same_char_mean_sim": 0.6621,
+        "confusable_pair_mean_sim": 0.5616,
+        "separation_margin": 0.1006
+      },
+      "Deformed_KaiTi": {
+        "same_char_mean_sim": 0.7835,
+        "confusable_pair_mean_sim": 0.5883,
+        "separation_margin": 0.1952
+      }
+    }
+  },
+  "total_elapsed_sec": 398.87
+}
