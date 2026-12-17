@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.DS_Store
+.vscode/
+.idea/
+data/CASIA-HWDB*/
+data/ICDAR13/
+data/PrintedArtistic/
+data/CTW/
+data/CASIA-AHCDB/
